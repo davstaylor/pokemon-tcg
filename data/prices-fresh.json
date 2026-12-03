@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:27:48.297Z",
+  "generatedAt": "2026-12-03T10:28:10.966Z",
   "records": {
     "base1-1": {
       "cardId": "base1-1",
@@ -7,12 +7,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 35.12,
+          "trend": 61.45,
           "low": 9.9,
           "avg30": 56.74,
           "avg7": 50.78,
           "avg1": 50.8,
-          "updatedAt": "2026-12-01T16:33:31.920Z"
+          "updatedAt": "2026-12-02T15:41:47.634Z"
         }
       }
     },
@@ -22,12 +22,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 110.42,
+          "trend": 117.88,
           "low": 20,
           "avg30": 121.08,
           "avg7": 86.54,
           "avg1": 99.99,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.634Z"
         }
       }
     },
@@ -37,12 +37,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 46.62,
+          "trend": 44.58,
           "low": 4,
           "avg30": 35.67,
           "avg7": 45.23,
           "avg1": 54.67,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.634Z"
         }
       }
     },
@@ -52,12 +52,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 387.04,
+          "trend": 372.28,
           "low": 85,
           "avg30": 381.24,
           "avg7": 326.5,
           "avg1": 199.95,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -67,12 +67,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 26.03,
+          "trend": 23.74,
           "low": 6,
           "avg30": 32.97,
           "avg7": 32.12,
           "avg1": 21.62,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -82,12 +82,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 18.42,
+          "trend": 19.22,
           "low": 0.5,
           "avg30": 21.93,
           "avg7": 15.05,
           "avg1": 7.98,
-          "updatedAt": "2026-12-01T16:33:31.832Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -97,12 +97,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 10.91,
+          "trend": 10.23,
           "low": 0.5,
           "avg30": 13.13,
           "avg7": 12.37,
           "avg1": 2.73,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -112,12 +112,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 8.8,
+          "trend": 13.66,
           "low": 0.5,
           "avg30": 9.82,
           "avg7": 7.98,
           "avg1": 13.87,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -127,12 +127,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 20.64,
+          "trend": 20.73,
           "low": 3.99,
           "avg30": 27.16,
           "avg7": 22.9,
           "avg1": 11.2,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -142,12 +142,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 43.18,
+          "trend": 49.2,
           "low": 3.75,
           "avg30": 50.44,
           "avg7": 18.98,
           "avg1": 14.59,
-          "updatedAt": "2026-12-01T16:33:31.832Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -157,12 +157,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 31.68,
+          "trend": 27.06,
           "low": 4,
           "avg30": 32.65,
           "avg7": 25.48,
           "avg1": 25.27,
-          "updatedAt": "2026-12-01T16:33:31.920Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -172,12 +172,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 17.24,
+          "trend": 15.6,
           "low": 0.69,
           "avg30": 18.06,
           "avg7": 18.64,
           "avg1": 13.26,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -187,12 +187,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 28.22,
+          "trend": 28.17,
           "low": 3,
           "avg30": 31.11,
           "avg7": 21.69,
           "avg1": 20.11,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -202,12 +202,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 39.65,
+          "trend": 31.07,
           "low": 3.99,
           "avg30": 53.33,
           "avg7": 33.76,
           "avg1": 20.99,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -217,12 +217,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 173.24,
-          "low": 20,
+          "trend": 152.26,
+          "low": 21,
           "avg30": 127.93,
           "avg7": 155.65,
           "avg1": 173.75,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -232,12 +232,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 33.32,
-          "low": 4,
+          "trend": 39.9,
+          "low": 3.99,
           "avg30": 36.48,
           "avg7": 30.18,
           "avg1": 41.25,
-          "updatedAt": "2026-12-01T16:33:31.815Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -247,12 +247,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.86,
+          "trend": 3.53,
           "low": 0.09,
           "avg30": 5.34,
           "avg7": 4.95,
           "avg1": 2.91,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.634Z"
         }
       }
     },
@@ -262,12 +262,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 18.3,
+          "trend": 16.05,
           "low": 1,
           "avg30": 22.97,
           "avg7": 31.56,
           "avg1": 15.96,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -277,12 +277,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 9.25,
+          "trend": 8.67,
           "low": 0.5,
           "avg30": 9.72,
           "avg7": 9.08,
           "avg1": 8.15,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -292,12 +292,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 12.55,
+          "trend": 12.63,
           "low": 0.02,
           "avg30": 10.86,
           "avg7": 10.73,
           "avg1": 6.4,
-          "updatedAt": "2026-12-01T16:33:31.815Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -307,12 +307,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 6.69,
+          "trend": 6.67,
           "low": 0.4,
           "avg30": 9.57,
           "avg7": 5.26,
           "avg1": 4.49,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -322,12 +322,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 10.71,
+          "trend": 12.59,
           "low": 0.5,
           "avg30": 12.17,
           "avg7": 9.64,
           "avg1": 5.31,
-          "updatedAt": "2026-12-01T16:33:31.815Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -337,12 +337,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 4.63,
+          "trend": 4.31,
           "low": 0.05,
           "avg30": 5.59,
           "avg7": 3.47,
           "avg1": 5.12,
-          "updatedAt": "2026-12-01T16:33:31.815Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -352,12 +352,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.71,
+          "trend": 3.22,
           "low": 0.02,
           "avg30": 4.79,
           "avg7": 2.65,
           "avg1": 3.39,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -367,12 +367,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 5.33,
+          "trend": 5.04,
           "low": 0.1,
           "avg30": 4.96,
           "avg7": 5.88,
           "avg1": 3.46,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.634Z"
         }
       }
     },
@@ -382,12 +382,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 2.95,
+          "trend": 2.72,
           "low": 0.02,
           "avg30": 3.02,
           "avg7": 4.13,
           "avg1": 4.73,
-          "updatedAt": "2026-12-01T16:33:31.920Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -397,12 +397,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.44,
+          "trend": 1.22,
           "low": 0.02,
           "avg30": 2.4,
           "avg7": 1.43,
           "avg1": 1.15,
-          "updatedAt": "2026-12-01T16:33:31.920Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -417,7 +417,7 @@
           "avg30": 1.74,
           "avg7": 1.26,
           "avg1": 2.1,
-          "updatedAt": "2026-12-01T16:33:31.920Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -427,12 +427,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.08,
+          "trend": 2.78,
           "low": 0.02,
           "avg30": 2.59,
           "avg7": 2.26,
           "avg1": 1.73,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -442,12 +442,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.06,
+          "trend": 1.95,
           "low": 0.05,
           "avg30": 8.37,
           "avg7": 3.44,
           "avg1": 3.35,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -457,12 +457,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.01,
+          "trend": 0.9,
           "low": 0.02,
           "avg30": 1.35,
           "avg7": 1.5,
           "avg1": 1.09,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -472,12 +472,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.45,
+          "trend": 3.14,
           "low": 0.02,
           "avg30": 4.48,
           "avg7": 4.12,
           "avg1": 2,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -487,12 +487,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.87,
+          "trend": 0.93,
           "low": 0.02,
           "avg30": 2.09,
           "avg7": 1.37,
           "avg1": 1.97,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -502,12 +502,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.76,
+          "trend": 0.73,
           "low": 0.02,
           "avg30": 1.32,
           "avg7": 0.69,
           "avg1": 0.93,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -517,12 +517,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.91,
+          "trend": 1.81,
           "low": 0.02,
           "avg30": 5.51,
           "avg7": 3.15,
           "avg1": 3.07,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -532,12 +532,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 4.91,
+          "trend": 4.17,
           "low": 0.02,
           "avg30": 5.05,
           "avg7": 5.29,
           "avg1": 6.66,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -547,12 +547,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.53,
+          "trend": 3.31,
           "low": 0.02,
           "avg30": 4.28,
           "avg7": 4.38,
           "avg1": 2.92,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -562,12 +562,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 2.17,
+          "trend": 2.07,
           "low": 0.02,
           "avg30": 2.1,
           "avg7": 1.87,
           "avg1": 6.3,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -577,12 +577,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.88,
+          "trend": 3.48,
           "low": 0.02,
           "avg30": 3.78,
           "avg7": 4.16,
           "avg1": 4.85,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -592,12 +592,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 5.58,
+          "trend": 5.15,
           "low": 0.02,
           "avg30": 4.63,
           "avg7": 6.82,
           "avg1": 20.68,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -607,12 +607,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 2.91,
+          "trend": 2.67,
           "low": 0.02,
           "avg30": 2.35,
           "avg7": 2.34,
           "avg1": 3.42,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -622,12 +622,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 4.43,
+          "trend": 3.87,
           "low": 0.04,
           "avg30": 5.86,
           "avg7": 4.5,
           "avg1": 4.6,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -637,12 +637,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.03,
+          "trend": 0.96,
           "low": 0.02,
           "avg30": 1.29,
           "avg7": 1.01,
           "avg1": 0.89,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -652,12 +652,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 5.65,
+          "trend": 6.11,
           "low": 0.02,
           "avg30": 4.44,
           "avg7": 7.18,
           "avg1": 2.36,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -667,12 +667,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.32,
+          "trend": 1.26,
           "low": 0.02,
           "avg30": 2.09,
           "avg7": 1.42,
           "avg1": 2.46,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -682,12 +682,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 4.67,
+          "trend": 4.07,
           "low": 0.02,
           "avg30": 4.01,
           "avg7": 3.74,
           "avg1": 5.13,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -697,12 +697,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.85,
+          "trend": 0.73,
           "low": 0.02,
           "avg30": 0.83,
           "avg7": 0.47,
           "avg1": 1,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -712,12 +712,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.85,
+          "trend": 0.64,
           "low": 0.02,
           "avg30": 2.19,
           "avg7": 1.34,
           "avg1": 1.15,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -727,12 +727,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.29,
+          "trend": 1,
           "low": 0.02,
           "avg30": 2.13,
           "avg7": 2.04,
           "avg1": 0.84,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -742,12 +742,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.38,
+          "trend": 1.22,
           "low": 0.02,
           "avg30": 1.54,
           "avg7": 1.47,
           "avg1": 1.08,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -757,12 +757,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.15,
+          "trend": 1.04,
           "low": 0.02,
           "avg30": 1.1,
           "avg7": 0.69,
           "avg1": 0.62,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -772,12 +772,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.57,
+          "trend": 1.42,
           "low": 0.02,
           "avg30": 0.83,
           "avg7": 0.64,
           "avg1": 0.5,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -787,12 +787,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.53,
+          "trend": 0.47,
           "low": 0.02,
           "avg30": 0.87,
           "avg7": 0.63,
           "avg1": 0.34,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -802,12 +802,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 2.81,
+          "trend": 2.76,
           "low": 0.02,
           "avg30": 2.36,
           "avg7": 1.4,
           "avg1": 1.66,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -817,12 +817,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.98,
+          "trend": 0.76,
           "low": 0.02,
           "avg30": 1.35,
           "avg7": 0.7,
           "avg1": 0.97,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -832,12 +832,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.1,
+          "trend": 0.96,
           "low": 0.02,
           "avg30": 1.17,
           "avg7": 0.69,
           "avg1": 0.71,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -847,12 +847,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.66,
+          "trend": 1.63,
           "low": 0.02,
           "avg30": 2.01,
           "avg7": 1.57,
           "avg1": 2.47,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -862,12 +862,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 8.14,
+          "trend": 7.14,
           "low": 0.1,
           "avg30": 8.36,
           "avg7": 6.67,
           "avg1": 3.38,
-          "updatedAt": "2026-12-01T16:33:31.832Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -877,12 +877,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.8,
+          "trend": 1.59,
           "low": 0.02,
           "avg30": 1.5,
           "avg7": 0.66,
           "avg1": 1.45,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -892,12 +892,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.17,
+          "trend": 1.02,
           "low": 0.02,
           "avg30": 0.96,
           "avg7": 0.77,
           "avg1": 0.4,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -907,12 +907,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.17,
+          "trend": 2.87,
           "low": 0.02,
           "avg30": 1.59,
           "avg7": 2.17,
           "avg1": 18.96,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -922,12 +922,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 2.8,
+          "trend": 2.59,
           "low": 0.02,
           "avg30": 1.33,
           "avg7": 2.23,
           "avg1": 16.62,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -937,12 +937,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 4.6,
-          "low": 0.03,
+          "trend": 6.76,
+          "low": 0.04,
           "avg30": 7.86,
           "avg7": 4.98,
           "avg1": 2.18,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -952,12 +952,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.52,
+          "trend": 0.26,
           "low": 0.02,
           "avg30": 1.68,
           "avg7": 0.8,
           "avg1": 0.69,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -967,12 +967,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.81,
+          "trend": 0.72,
           "low": 0.02,
           "avg30": 0.77,
           "avg7": 0.5,
           "avg1": 0.47,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -982,12 +982,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.2,
+          "trend": 1.05,
           "low": 0.02,
           "avg30": 1.27,
           "avg7": 0.58,
           "avg1": 1.05,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -997,12 +997,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 6.97,
+          "trend": 7.14,
           "low": 0.02,
           "avg30": 3.86,
           "avg7": 6.36,
           "avg1": 36,
-          "updatedAt": "2026-12-01T16:33:31.832Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1012,12 +1012,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.72,
+          "trend": 1.54,
           "low": 0.02,
           "avg30": 1.51,
           "avg7": 1.01,
           "avg1": 0.93,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1027,12 +1027,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.71,
+          "trend": 0.66,
           "low": 0.02,
           "avg30": 0.78,
           "avg7": 0.43,
           "avg1": 0.52,
-          "updatedAt": "2026-12-01T16:33:31.832Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1042,12 +1042,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 9.51,
+          "trend": 8.47,
           "low": 1,
           "avg30": 9.4,
           "avg7": 9.85,
           "avg1": 19.49,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1057,12 +1057,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.09,
+          "trend": 2.97,
           "low": 0.25,
           "avg30": 4.27,
           "avg7": 6.45,
           "avg1": 1.45,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1072,12 +1072,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 8.45,
+          "trend": 7.46,
           "low": 0.7,
           "avg30": 8.28,
           "avg7": 6.75,
           "avg1": 15,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1092,7 +1092,7 @@
           "avg30": 9.72,
           "avg7": 8.55,
           "avg1": 11.98,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1102,12 +1102,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 9.63,
+          "trend": 8.75,
           "low": 3,
           "avg30": 9.93,
           "avg7": 11.19,
           "avg1": 9.45,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1117,12 +1117,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 4.94,
+          "trend": 4.29,
           "low": 0.12,
           "avg30": 4.16,
           "avg7": 4.32,
           "avg1": 3.25,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1132,12 +1132,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 10.9,
+          "trend": 10.51,
           "low": 1.99,
           "avg30": 10.01,
           "avg7": 9.54,
           "avg1": 15,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1147,12 +1147,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 7.6,
+          "trend": 7.11,
           "low": 1,
           "avg30": 7.9,
           "avg7": 5.21,
           "avg1": 5.72,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1167,7 +1167,7 @@
           "avg30": 12.21,
           "avg7": 8.57,
           "avg1": 19.58,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1177,12 +1177,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.67,
+          "trend": 4.11,
           "low": 0.02,
           "avg30": 3.21,
           "avg7": 3.77,
           "avg1": 5.2,
-          "updatedAt": "2026-12-01T16:33:31.832Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1192,12 +1192,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.79,
+          "trend": 2.02,
           "low": 0.02,
           "avg30": 1.79,
           "avg7": 2,
           "avg1": 1.98,
-          "updatedAt": "2026-12-01T16:33:31.832Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1207,12 +1207,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.32,
+          "trend": 0.1,
           "low": 0.02,
           "avg30": 0.92,
           "avg7": 0.49,
           "avg1": 2.24,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1222,12 +1222,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 2.13,
+          "trend": 2.19,
           "low": 0.02,
           "avg30": 2.17,
           "avg7": 2.55,
           "avg1": 4.09,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1237,12 +1237,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 7.72,
+          "trend": 7.11,
           "low": 0.09,
           "avg30": 5.7,
           "avg7": 3.99,
           "avg1": 3.23,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1252,12 +1252,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.67,
+          "trend": 0.53,
           "low": 0.02,
           "avg30": 1.24,
           "avg7": 0.85,
           "avg1": 1.5,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1272,7 +1272,7 @@
           "avg30": 2.62,
           "avg7": 2.05,
           "avg1": 1.55,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1282,12 +1282,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 4.2,
+          "trend": 3.91,
           "low": 0.15,
           "avg30": 3.92,
           "avg7": 5.63,
           "avg1": 2.85,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1297,12 +1297,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.76,
+          "trend": 0.54,
           "low": 0.02,
           "avg30": 1.16,
           "avg7": 0.87,
           "avg1": 1.88,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1312,12 +1312,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.58,
+          "trend": 1.33,
           "low": 0.02,
           "avg30": 1.82,
           "avg7": 0.49,
           "avg1": 1.01,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1327,12 +1327,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 3.79,
+          "trend": 3.42,
           "low": 0.04,
           "avg30": 4.01,
           "avg7": 4.99,
           "avg1": 5.53,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1342,12 +1342,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.25,
+          "trend": 0.02,
           "low": 0.02,
           "avg30": 0.63,
           "avg7": 0.34,
           "avg1": 0.45,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1357,12 +1357,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.53,
+          "trend": 0.47,
           "low": 0.02,
           "avg30": 0.49,
           "avg7": 0.61,
           "avg1": 0.6,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1372,12 +1372,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.44,
+          "trend": 1.32,
           "low": 0.02,
           "avg30": 0.72,
           "avg7": 2.16,
           "avg1": 7.55,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1392,7 +1392,7 @@
           "avg30": 0.41,
           "avg7": 0.37,
           "avg1": 0.21,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1402,12 +1402,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.3,
+          "trend": 0.25,
           "low": 0.02,
           "avg30": 0.27,
           "avg7": 0.22,
           "avg1": 0.12,
-          "updatedAt": "2026-12-01T16:33:31.832Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1417,12 +1417,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.46,
+          "trend": 0.42,
           "low": 0.02,
           "avg30": 0.35,
           "avg7": 0.4,
           "avg1": 0.91,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1432,12 +1432,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 4.15,
+          "trend": 4.16,
           "low": 0.09,
           "avg30": 4.74,
           "avg7": 4.83,
           "avg1": 3.42,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1447,12 +1447,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.18,
+          "trend": 0.15,
           "low": 0.02,
           "avg30": 0.21,
           "avg7": 0.23,
           "avg1": 0.1,
-          "updatedAt": "2026-12-01T16:33:31.859Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1462,12 +1462,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.26,
+          "trend": 0.19,
           "low": 0.02,
           "avg30": 0.36,
           "avg7": 0.28,
           "avg1": 0.1,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1477,12 +1477,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.15,
+          "trend": 0.13,
           "low": 0.02,
           "avg30": 0.31,
           "avg7": 0.24,
           "avg1": 0.1,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.616Z"
         }
       }
     },
@@ -1492,12 +1492,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.52,
+          "trend": 0.42,
           "low": 0.02,
           "avg30": 0.54,
           "avg7": 0.5,
           "avg1": 0.4,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1507,12 +1507,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 1.03,
+          "trend": 0.94,
           "low": 0.02,
           "avg30": 0.58,
           "avg7": 0.27,
           "avg1": 0.98,
-          "updatedAt": "2026-12-01T16:33:31.828Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     },
@@ -1522,12 +1522,12 @@
         "cardmarket": {
           "source": "cardmarket",
           "unit": "EUR",
-          "trend": 0.11,
+          "trend": 0.1,
           "low": 0.02,
           "avg30": 0.27,
           "avg7": 0.21,
           "avg1": 0.18,
-          "updatedAt": "2026-12-01T16:33:31.804Z"
+          "updatedAt": "2026-12-02T15:41:47.630Z"
         }
       }
     }
